@@ -7,7 +7,7 @@ checks to run before opening a pull request.
 ## Reporting Bugs and Asking Questions
 
 Open an issue on
-[GitHub Issues](https://github.com/OKESTRO-AICloudRecovery/KubePACS/issues).
+[GitHub Issues](https://github.com/ddps-lab/KubePACS/issues).
 Search existing issues first to avoid duplicates. A useful report includes:
 
 - The commit you used (`git rev-parse HEAD`) or the Helm chart version.

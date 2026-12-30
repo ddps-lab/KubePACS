@@ -8,7 +8,7 @@
 
 ## Checklist
 
-- [ ] I read [CONTRIBUTING.md](https://github.com/OKESTRO-AICloudRecovery/KubePACS/blob/main/CONTRIBUTING.md).
+- [ ] I read [CONTRIBUTING.md](https://github.com/ddps-lab/KubePACS/blob/main/CONTRIBUTING.md).
 - [ ] Optimizer changes: unit tests and `optimizer/check_optimizer.py` pass.
 - [ ] `figures/` changes: `figures/reproduce.py` passes.
 - [ ] Documentation is updated for changed commands, inputs, or outputs.

@@ -94,7 +94,7 @@ repository. It needs [uv](#install-uv-and-python) and has been verified on
 Linux x86-64.
 
 ```sh
-git clone https://github.com/OKESTRO-AICloudRecovery/KubePACS.git
+git clone https://github.com/ddps-lab/KubePACS.git
 cd KubePACS
 uv sync --locked --project optimizer
 uv run --locked --project optimizer python optimizer/check_optimizer.py --case us-east-1,10,1,2 --output artifact-results/optimizer-quickstart
@@ -179,7 +179,7 @@ artifact, requirements, and evaluation workflows, and
 supplied results. The artifact passed the Middleware '26 artifact evaluation
 and was awarded the **Artifacts Available**, **Artifacts Functional**, and
 **Results Reproduced** badges. The
-[`middleware26-ae`](https://github.com/OKESTRO-AICloudRecovery/KubePACS/tree/middleware26-ae)
+[`middleware26-ae`](https://github.com/ddps-lab/KubePACS/tree/middleware26-ae)
 tag marks the artifact evaluation version.
 
 Running the experiments on AWS requires cloud resources, setup time, and usage
@@ -271,7 +271,7 @@ No GPU or cloud account is needed. Internet access is required to obtain the
 repository and install dependencies, not to generate the results.
 
 ```sh
-git clone https://github.com/OKESTRO-AICloudRecovery/KubePACS.git
+git clone https://github.com/ddps-lab/KubePACS.git
 cd KubePACS
 ```
 
