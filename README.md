@@ -179,7 +179,7 @@ artifact, requirements, and evaluation workflows, and
 supplied results. The artifact passed the Middleware '26 artifact evaluation
 and was awarded the **Artifacts Available**, **Artifacts Functional**, and
 **Results Reproduced** badges. The
-[`middleware26-ae`](https://github.com/OKESTRO-AICloudRecovery/KubePACS/tree/middleware26-ae)
+[`middleware26-ae`](https://github.com/ddps-lab/KubePACS/tree/middleware26-ae)
 tag marks the artifact evaluation version.
 
 Running the experiments on AWS requires cloud resources, setup time, and usage
